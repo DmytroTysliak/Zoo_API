@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "AnimalsController",
+    "Method": "Get",
+    "RelativePath": "api/Animals",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AnimalsController",
+    "Method": "Post",
+    "RelativePath": "api/Animals",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "ZooAPI_2._0.Models.AnimalDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

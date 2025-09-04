@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36202.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ZooAPI_2.0", "ZooAPI_2.0\ZooAPI_2.0.csproj", "{6F8EDEFC-724C-485F-8AD8-A19509B9E06A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6F8EDEFC-724C-485F-8AD8-A19509B9E06A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6F8EDEFC-724C-485F-8AD8-A19509B9E06A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6F8EDEFC-724C-485F-8AD8-A19509B9E06A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6F8EDEFC-724C-485F-8AD8-A19509B9E06A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0CBB48D7-D28D-4468-817A-9A666906F884}
+	EndGlobalSection
+EndGlobal
